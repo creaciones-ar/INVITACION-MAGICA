@@ -10,7 +10,7 @@ const CONFIG = {
   inicio: "2027-04-19T16:30:00-03:00",   // fecha y hora de inicio (con zona horaria)
   fin:    "2027-04-19T19:30:00-03:00",   // fecha y hora de fin
   lugar: "Mi Casa",
-  direccion: "Llorente 528, Buenos Aires",
+  direccion: "Buenos Aires",
   mapa: "https://www.google.com/maps/search/?api=1&query=Llorente+528+Buenos+Aires",
   whatsapp: "5491121825254",              // con código de país, sin + ni espacios
   limite: "15 de Abril",
